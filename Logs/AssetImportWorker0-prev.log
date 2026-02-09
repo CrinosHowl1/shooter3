@@ -1,0 +1,2052 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.2/respin/6000.2.8f1-e4064264ae96' branch; Version is '6000.2.8f1 (c9992ac36c34) revision 13211946'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-papou" at "2026-02-07T16:07:01.4823842Z"
+OS: 'Windows 11  (10.0.26200) 64bit Professional' Language: 'en' Physical Memory: 32653 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+Date: 2026-02-07T16:07:01Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.2.8f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Local Programming Projects/Unity/try3/third_person_shooter3
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+60443
+-licensingIpc
+LicenseClient-papou
+-job-worker-count
+5
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Local Programming Projects/Unity/try3/third_person_shooter3
+C:/Local Programming Projects/Unity/try3/third_person_shooter3
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [8284]  Target information:
+
+Player connection [8284]  * "[IP] 192.168.1.145 [Port] 0 [Flags] 2 [Guid] 615449824 [EditorId] 615449824 [Version] 1048832 [Id] WindowsEditor(7,stavraklas) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8284] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8284] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 19332, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.17.4+4293ba1
+  Session Id:              675e9cc0e1f544b1a25c943807a11bbe
+  Correlation Id:          e3e0d151a3024e8fd488633ff8c16f7f
+  External correlation Id: 6692388315044269949
+  Machine Id:              IPVsrwzESXJlZaxJwBLYvwQkgBc=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-papou" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-papou-notifications" at "2026-02-07T16:07:01.5145518Z"
+[Licensing::Module] Licensing Background thread has ended after 0.03s
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 1.42 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.2.8f1 (c9992ac36c34)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.2.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Local Programming Projects/Unity/try3/third_person_shooter3/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon RX 7600 (ID=0x7480)
+    Vendor:   ATI
+    VRAM:     8134 MB
+    Driver:   32.0.23017.1001
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.2.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.2.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.2.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56964
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.8f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.2.8f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 0.004255 seconds.
+- Loaded All Assemblies, in  0.313 seconds
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.281 seconds
+Domain Reload Profiling: 593ms
+	BeginReloadAssembly (100ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (43ms)
+	LoadAllAssembliesAndSetupDomain (127ms)
+		LoadAssemblies (97ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (125ms)
+			TypeCache.Refresh (124ms)
+				TypeCache.ScanAssembly (114ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (281ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (244ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (43ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (50ms)
+			ProcessInitializeOnLoadAttributes (105ms)
+			ProcessInitializeOnLoadMethodAttributes (43ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.638 seconds
+Refreshing native plugins compatible for Editor in 0.77 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-third_person_shooter3
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.646 seconds
+Domain Reload Profiling: 1280ms
+	BeginReloadAssembly (147ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (416ms)
+		LoadAssemblies (285ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (210ms)
+			TypeCache.Refresh (149ms)
+				TypeCache.ScanAssembly (138ms)
+			BuildScriptInfoCaches (46ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (646ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (497ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (102ms)
+			ProcessInitializeOnLoadAttributes (342ms)
+			ProcessInitializeOnLoadMethodAttributes (42ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 0.84 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6250 unused Assets / (6.0 MB). Loaded Objects now: 6949.
+Memory consumption went from 133.8 MB to 127.8 MB.
+Total: 7.453800 ms (FindLiveObjects: 0.575300 ms CreateObjectMapping: 0.334400 ms MarkObjects: 4.304900 ms  DeleteObjects: 2.237400 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 668.376812 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/Bar.png
+  artifactKey: Guid(162bf9a89ac3d414c8a960a7724be4d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/Bar.png using Guid(162bf9a89ac3d414c8a960a7724be4d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '31a3e02a12d4f8b1f96d193d1bd01e74') in 0.0446774 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 124.994995 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/Bar.png
+  artifactKey: Guid(162bf9a89ac3d414c8a960a7724be4d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/Bar.png using Guid(162bf9a89ac3d414c8a960a7724be4d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f4eeacffded482571b55e14c77c0b96f') in 0.0054882 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 67.183784 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/Bar.png
+  artifactKey: Guid(162bf9a89ac3d414c8a960a7724be4d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/Bar.png using Guid(162bf9a89ac3d414c8a960a7724be4d7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '113581a9b240cbbf0078ea44272607ef') in 0.0362331 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 1555.830074 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/playerHealthImg.png
+  artifactKey: Guid(8855c970bfd6c574591f2ca77ffc6262) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/playerHealthImg.png using Guid(8855c970bfd6c574591f2ca77ffc6262) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '40a315d7029e4f37fe61c2c194232550') in 0.006438 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.754023 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/playerHealthImg.png
+  artifactKey: Guid(8855c970bfd6c574591f2ca77ffc6262) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/playerHealthImg.png using Guid(8855c970bfd6c574591f2ca77ffc6262) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f32adf9857e55c6b48f13f51cf9f5133') in 0.0084548 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 737.387901 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/hitmarker.png
+  artifactKey: Guid(800d33fa95ae96d45a654c8b5245aaea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/hitmarker.png using Guid(800d33fa95ae96d45a654c8b5245aaea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2480e7e1c59b61946f587bdf2773de50') in 0.0053932 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 6.828331 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/hitmarker.png
+  artifactKey: Guid(800d33fa95ae96d45a654c8b5245aaea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/hitmarker.png using Guid(800d33fa95ae96d45a654c8b5245aaea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3de136414a26e314d0f12eb5b8637533') in 0.0077826 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 38.103128 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/hitmarker.png
+  artifactKey: Guid(800d33fa95ae96d45a654c8b5245aaea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/hitmarker.png using Guid(800d33fa95ae96d45a654c8b5245aaea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd901deb7e77b5f68814829f7600567a2') in 0.0072813 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.565 seconds
+Refreshing native plugins compatible for Editor in 0.95 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.654 seconds
+Domain Reload Profiling: 1217ms
+	BeginReloadAssembly (175ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (328ms)
+		LoadAssemblies (266ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (137ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (120ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (654ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (523ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (101ms)
+			ProcessInitializeOnLoadAttributes (360ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 0.99 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6246 unused Assets / (4.9 MB). Loaded Objects now: 6979.
+Memory consumption went from 143.8 MB to 138.9 MB.
+Total: 8.000200 ms (FindLiveObjects: 0.584500 ms CreateObjectMapping: 0.671700 ms MarkObjects: 4.662600 ms  DeleteObjects: 2.080500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.552 seconds
+Refreshing native plugins compatible for Editor in 0.67 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.653 seconds
+Domain Reload Profiling: 1205ms
+	BeginReloadAssembly (165ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (41ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (325ms)
+		LoadAssemblies (260ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (138ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (121ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (653ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (526ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (362ms)
+			ProcessInitializeOnLoadMethodAttributes (50ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (18ms)
+Refreshing native plugins compatible for Editor in 0.83 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6246 unused Assets / (5.4 MB). Loaded Objects now: 6982.
+Memory consumption went from 143.7 MB to 138.3 MB.
+Total: 9.006200 ms (FindLiveObjects: 0.694300 ms CreateObjectMapping: 0.711600 ms MarkObjects: 4.947800 ms  DeleteObjects: 2.651800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.563 seconds
+Refreshing native plugins compatible for Editor in 0.86 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Error saving file Library/StateCache/LayerSettings/9e/9ecc5c3c162a7aba29bafa64c8b94b7c.json. Error: System.IO.IOException: Sharing violation on path C:\Local Programming Projects\Unity\try3\third_person_shooter3\Library\StateCache\LayerSettings\9e\9ecc5c3c162a7aba29bafa64c8b94b7c.json
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.IO.FileOptions options) [0x00000] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int,System.IO.FileOptions)
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding, System.Int32 bufferSize) [0x00055] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding) [0x00000] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.StreamWriter..ctor(string,bool,System.Text.Encoding)
+  at System.IO.File.WriteAllText (System.String path, System.String contents, System.Text.Encoding encoding) [0x00034] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at UnityEditor.StateCache`1[T].SetState (UnityEngine.Hash128 key, T obj) [0x0004b] in <f255d7ad41bf4adf8576cc6ca3827ea0>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.StateCache`1<UnityEditor.Tools/LayerSettings>:SetState (UnityEngine.Hash128,UnityEditor.Tools/LayerSettings)
+UnityEditor.Tools:set_lockedLayers (int)
+UnityEditor.Tools:OnEnable ()
+UnityEngine.ScriptableObject:CreateScriptableObjectInstanceFromType (System.Type,bool)
+UnityEngine.ScriptableObject:CreateInstance (System.Type)
+UnityEngine.ScriptableObject:CreateInstance<UnityEditor.Tools> ()
+UnityEditor.Tools:get_get ()
+UnityEditor.Tools:get_visibleLayers ()
+UnityEditor.Animations.Rigging.BoneRendererUtils:.cctor () (at ./Library/PackageCache/com.unity.animation.rigging@e106d1f78228/Editor/Utils/BoneRendererUtils.cs:121)
+System.Runtime.CompilerServices.RuntimeHelpers:RunClassConstructor (System.RuntimeTypeHandle)
+UnityEditor.EditorAssemblies:ProcessInitializeOnLoadAttributes (System.Type[])
+
+(Filename: ./Library/PackageCache/com.unity.animation.rigging@e106d1f78228/Editor/Utils/BoneRendererUtils.cs Line: 121)
+
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.628 seconds
+Domain Reload Profiling: 1191ms
+	BeginReloadAssembly (168ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (41ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (22ms)
+	LoadAllAssembliesAndSetupDomain (335ms)
+		LoadAssemblies (260ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (148ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (125ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (628ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (500ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (340ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Refreshing native plugins compatible for Editor in 0.81 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6246 unused Assets / (4.3 MB). Loaded Objects now: 6985.
+Memory consumption went from 143.7 MB to 139.4 MB.
+Total: 7.876800 ms (FindLiveObjects: 0.658500 ms CreateObjectMapping: 0.671400 ms MarkObjects: 4.378800 ms  DeleteObjects: 2.167400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 1.22 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6239 unused Assets / (4.5 MB). Loaded Objects now: 6985.
+Memory consumption went from 143.9 MB to 139.4 MB.
+Total: 11.452700 ms (FindLiveObjects: 0.986500 ms CreateObjectMapping: 1.157600 ms MarkObjects: 6.611800 ms  DeleteObjects: 2.695800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.627 seconds
+Refreshing native plugins compatible for Editor in 0.67 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.599 seconds
+Domain Reload Profiling: 1225ms
+	BeginReloadAssembly (181ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (44ms)
+	RebuildCommonClasses (44ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (363ms)
+		LoadAssemblies (277ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (167ms)
+			TypeCache.Refresh (8ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (146ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (600ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (472ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (321ms)
+			ProcessInitializeOnLoadMethodAttributes (42ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 0.75 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6246 unused Assets / (4.4 MB). Loaded Objects now: 6988.
+Memory consumption went from 143.8 MB to 139.3 MB.
+Total: 7.739900 ms (FindLiveObjects: 0.553600 ms CreateObjectMapping: 0.677500 ms MarkObjects: 4.600000 ms  DeleteObjects: 1.908100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 4852.218649 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/EnemyHealthbar.cs
+  artifactKey: Guid(7fcd2ad3a02bb274f88fb650899ccb01) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Damage/EnemyHealthbar.cs using Guid(7fcd2ad3a02bb274f88fb650899ccb01) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd0714fd23ba5a9bbf2431032853c2690') in 0.1529593 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/Bar.png
+  artifactKey: Guid(162bf9a89ac3d414c8a960a7724be4d7) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Damage/Bar.png using Guid(162bf9a89ac3d414c8a960a7724be4d7) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'eda69e7841aa2e710261614ea74c48a9') in 0.04502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/playerHealthImg.png
+  artifactKey: Guid(8855c970bfd6c574591f2ca77ffc6262) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Damage/playerHealthImg.png using Guid(8855c970bfd6c574591f2ca77ffc6262) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a941e0ef31ea876a5ad9c0ce4e77076f') in 0.0099463 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.79 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6240 unused Assets / (4.3 MB). Loaded Objects now: 6989.
+Memory consumption went from 144.1 MB to 139.8 MB.
+Total: 8.275700 ms (FindLiveObjects: 0.606500 ms CreateObjectMapping: 0.731800 ms MarkObjects: 4.780500 ms  DeleteObjects: 2.155800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.752 seconds
+Refreshing native plugins compatible for Editor in 0.76 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.658 seconds
+Domain Reload Profiling: 1407ms
+	BeginReloadAssembly (237ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (67ms)
+	RebuildCommonClasses (41ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (417ms)
+		LoadAssemblies (345ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (172ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (151ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (658ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (515ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (117ms)
+			ProcessInitializeOnLoadAttributes (346ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 0.88 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6247 unused Assets / (4.4 MB). Loaded Objects now: 6992.
+Memory consumption went from 145.7 MB to 141.2 MB.
+Total: 6.995600 ms (FindLiveObjects: 0.568400 ms CreateObjectMapping: 0.609000 ms MarkObjects: 4.035800 ms  DeleteObjects: 1.781400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 12.152508 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/EnemyAI.cs
+  artifactKey: Guid(71aa13a457ce0124c97cad8f2852b461) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/EnemyAI.cs using Guid(71aa13a457ce0124c97cad8f2852b461) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a71c8a60fe83cd090a448cde280f7e6c') in 0.0016294 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.77 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6240 unused Assets / (4.7 MB). Loaded Objects now: 6992.
+Memory consumption went from 145.8 MB to 141.2 MB.
+Total: 10.058200 ms (FindLiveObjects: 0.578900 ms CreateObjectMapping: 0.989900 ms MarkObjects: 5.780800 ms  DeleteObjects: 2.707900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.786 seconds
+Refreshing native plugins compatible for Editor in 0.79 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.785 seconds
+Domain Reload Profiling: 1568ms
+	BeginReloadAssembly (231ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (72ms)
+	RebuildCommonClasses (44ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (441ms)
+		LoadAssemblies (353ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (185ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (157ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (785ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (646ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (151ms)
+			ProcessInitializeOnLoadAttributes (431ms)
+			ProcessInitializeOnLoadMethodAttributes (54ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Refreshing native plugins compatible for Editor in 1.03 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6247 unused Assets / (4.8 MB). Loaded Objects now: 6995.
+Memory consumption went from 145.8 MB to 140.9 MB.
+Total: 8.137700 ms (FindLiveObjects: 0.657300 ms CreateObjectMapping: 0.796300 ms MarkObjects: 4.525400 ms  DeleteObjects: 2.158100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 108.110232 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/EnemyAI.cs
+  artifactKey: Guid(71aa13a457ce0124c97cad8f2852b461) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/EnemyAI.cs using Guid(71aa13a457ce0124c97cad8f2852b461) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '47b9f6d9e78293bd5762aadf1182b7da') in 0.1133664 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.78 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6241 unused Assets / (4.3 MB). Loaded Objects now: 6996.
+Memory consumption went from 146.0 MB to 141.6 MB.
+Total: 7.495200 ms (FindLiveObjects: 0.580200 ms CreateObjectMapping: 0.693900 ms MarkObjects: 4.408000 ms  DeleteObjects: 1.812300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.238184 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/Hitmarkerdisplay.cs
+  artifactKey: Guid(b6cbf64c912c992409b9b218b558c0ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/Hitmarkerdisplay.cs using Guid(b6cbf64c912c992409b9b218b558c0ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dcc94838786314f7810a197d4e9c2825') in 0.0005373 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.618863 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/Hitmarkerdisplay.cs
+  artifactKey: Guid(b6cbf64c912c992409b9b218b558c0ce) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Damage/Hitmarkerdisplay.cs using Guid(b6cbf64c912c992409b9b218b558c0ce) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '36942d4761daea3c635fff0cdd751aa8') in 0.006094 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.709 seconds
+Refreshing native plugins compatible for Editor in 1.17 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.621 seconds
+Domain Reload Profiling: 1327ms
+	BeginReloadAssembly (218ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (63ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (412ms)
+		LoadAssemblies (299ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (198ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (178ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (621ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (487ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (121ms)
+			ProcessInitializeOnLoadAttributes (316ms)
+			ProcessInitializeOnLoadMethodAttributes (40ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (16ms)
+Refreshing native plugins compatible for Editor in 1.23 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6248 unused Assets / (5.6 MB). Loaded Objects now: 6999.
+Memory consumption went from 145.8 MB to 140.2 MB.
+Total: 11.648100 ms (FindLiveObjects: 0.782100 ms CreateObjectMapping: 0.849100 ms MarkObjects: 7.081100 ms  DeleteObjects: 2.934400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 0.84 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6241 unused Assets / (5.5 MB). Loaded Objects now: 6999.
+Memory consumption went from 146.0 MB to 140.4 MB.
+Total: 9.287100 ms (FindLiveObjects: 0.563200 ms CreateObjectMapping: 0.623800 ms MarkObjects: 5.543900 ms  DeleteObjects: 2.555400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.845238 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/Hitmarkerdisplay.cs
+  artifactKey: Guid(b6cbf64c912c992409b9b218b558c0ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Damage/Hitmarkerdisplay.cs using Guid(b6cbf64c912c992409b9b218b558c0ce) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0d87ed180b8b2b14e5ecdae504bd1fc1') in 0.0019078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.564 seconds
+Refreshing native plugins compatible for Editor in 0.74 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.613 seconds
+Domain Reload Profiling: 1176ms
+	BeginReloadAssembly (170ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (27ms)
+	LoadAllAssembliesAndSetupDomain (327ms)
+		LoadAssemblies (262ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (138ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (118ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (613ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (482ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (106ms)
+			ProcessInitializeOnLoadAttributes (328ms)
+			ProcessInitializeOnLoadMethodAttributes (39ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Refreshing native plugins compatible for Editor in 0.73 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6248 unused Assets / (4.5 MB). Loaded Objects now: 7002.
+Memory consumption went from 145.8 MB to 141.3 MB.
+Total: 7.544100 ms (FindLiveObjects: 0.700300 ms CreateObjectMapping: 0.715900 ms MarkObjects: 4.307300 ms  DeleteObjects: 1.820200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 87.974069 seconds.
+  path: Assets/SimpleZombies/Prefabs
+  artifactKey: Guid(e8e5cbd59a096144689e2cf3dd6b92a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs using Guid(e8e5cbd59a096144689e2cf3dd6b92a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2d02f191156a631c4db7d78826646dc9') in 0.0018788 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.034800 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_01_Blue.prefab
+  artifactKey: Guid(72f453114593d924c8de9246042c4638) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_01_Blue.prefab using Guid(72f453114593d924c8de9246042c4638) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9b06ae0b19a31749053d309ccd22c9b3') in 0.4279246 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 93
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_Police_Green.prefab
+  artifactKey: Guid(465d3afd985ad7f4a92166553a637975) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_Police_Green.prefab using Guid(465d3afd985ad7f4a92166553a637975) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '32d1ede3c8ac7bc384a4bae52a8ae402') in 0.0208185 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 99
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_03_Blue.prefab
+  artifactKey: Guid(fa1ca881135b8124cb5795f8b13489af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_03_Blue.prefab using Guid(fa1ca881135b8124cb5795f8b13489af) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'fb1b826cdcd0e3b9de192df96d91d8c7') in 0.0116408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 95
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_Nazi_Green.prefab
+  artifactKey: Guid(854dd028a9ef832429e653c1d2b48ff8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_Nazi_Green.prefab using Guid(854dd028a9ef832429e653c1d2b48ff8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e326ac744c4f4f46c34bf56cc6dc82aa') in 0.0139649 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 97
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_BeachBabe_Blue.prefab
+  artifactKey: Guid(3976d656301ac88458354aff5e0bef56) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_BeachBabe_Blue.prefab using Guid(3976d656301ac88458354aff5e0bef56) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '78b5c35e1d7fa1a5d5854b87bf48d817') in 0.0114721 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 95
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_01_Grey.prefab
+  artifactKey: Guid(5e1170498f1a68a4bb6c553bf32aae46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_01_Grey.prefab using Guid(5e1170498f1a68a4bb6c553bf32aae46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '224e7c38695d59cbe3281cb2214338fa') in 0.0102295 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 93
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_Nazi_Blue.prefab
+  artifactKey: Guid(f97bc252a35c5f54cac4b35464022ade) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_Nazi_Blue.prefab using Guid(f97bc252a35c5f54cac4b35464022ade) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '994008c03aa613e2e98aaa91feac3000') in 0.0127916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 97
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_BeachBabe_Grey.prefab
+  artifactKey: Guid(3e6cf4cb8406f94499635a0e4a34ef1a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_BeachBabe_Grey.prefab using Guid(3e6cf4cb8406f94499635a0e4a34ef1a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'd8609e07045cda3a5a68598b6cee9138') in 0.0104302 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 95
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_BusinessMan_Green.prefab
+  artifactKey: Guid(3eaad1cdba1fe884fbec003e3c3ef784) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_BusinessMan_Green.prefab using Guid(3eaad1cdba1fe884fbec003e3c3ef784) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '775c22e73faf4dea11ab610c0332ea6d') in 0.0108284 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 95
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_BusinessMan_Blue.prefab
+  artifactKey: Guid(44d64d93567377c44950d51ed27a9c39) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_BusinessMan_Blue.prefab using Guid(44d64d93567377c44950d51ed27a9c39) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8bacd2fd344050449d2b5339a45278db') in 0.0112844 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 95
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/SimpleZombies/Prefabs/SimpleZombies_03_Green.prefab
+  artifactKey: Guid(a5a278e6c272ae145a2994ec66461e6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/SimpleZombies/Prefabs/SimpleZombies_03_Green.prefab using Guid(a5a278e6c272ae145a2994ec66461e6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '071a7199c555ff3fb1f517b53934dfcb') in 0.0108829 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 95
+
+========================================================================
+Received Import Request.
+  Time since last request: 22.251799 seconds.
+  path: Assets/_ProjectFiles/Scripts/Damage/Hitmarkerdisplay.cs
+  artifactKey: Guid(b6cbf64c912c992409b9b218b558c0ce) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Damage/Hitmarkerdisplay.cs using Guid(b6cbf64c912c992409b9b218b558c0ce) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ee8251fe7e7b79f08ce0efa62c9fed8b') in 0.1133927 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.385243 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/BasicZombie.asset
+  artifactKey: Guid(c1cd8e7e1e55e564e91d5eae96e6a534) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/BasicZombie.asset using Guid(c1cd8e7e1e55e564e91d5eae96e6a534) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2a0fea818289736793a1cc30a13614f3') in 0.001168 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.958821 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/BasicZombie.asset
+  artifactKey: Guid(c1cd8e7e1e55e564e91d5eae96e6a534) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/BasicZombie.asset using Guid(c1cd8e7e1e55e564e91d5eae96e6a534) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '95522374128f6c4ca09b4687cf5b380f') in 0.0201703 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 56.297089 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'da985ecdc6dd095cba62026b03518e7b') in 0.0063659 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 50.995936 seconds.
+  path: ProjectSettings/TagManager.asset
+  artifactKey: Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3a7edb23da3ecee511b0136481fac718') in 0.00087 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.293486 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '6b4d9293f2c6714620fc08ca16448d82') in 0.0084502 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 13.093504 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cb7841c541c89fbe233de43cd6a1a552') in 0.0141699 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 172
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.902888 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'be3a85e8333254a55bab1b4e42288da0') in 0.0262646 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 168
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.076237 seconds.
+  path: Assets/Scenes/SampleScene.unity
+  artifactKey: Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/Scenes/SampleScene.unity using Guid(99c9720ab356a0642a771bea13969a05) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '132338861e2620a76b0a3370856e451c') in 0.0056246 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 29.186827 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '64ae8ccc09ddf1a7c8a648c8c1dc9330') in 0.0160377 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.932161 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0c400c8246a32d2d9557bf1db3a8b12c') in 0.0200797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.191325 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4a4b65760e4587392fc735091b014665') in 0.0111759 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.939484 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'a0371837cb150e793e140e87ab85cddd') in 0.0143052 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 19.511175 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '6692cc75d6855f4a6e85e4939203ff7c') in 0.0106343 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.931939 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '39787fffde6a5172d618a5e6d7b57793') in 0.0110555 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.305702 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '750498b032c832493fea24bda4c2ebc1') in 0.0108246 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.149907 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '037f0cbde5597cf4e8ee5d1dd5058458') in 0.0106159 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.947917 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7df9055ccfeab8feb2c607354fbe392c') in 0.010534 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.478664 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '221541ff512e053029c585a9169d53a5') in 0.0105818 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.942362 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '253aaabe8b1a1c4fb6b986d4073bcedb') in 0.014276 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.280966 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9b7991dddbbc1eb99527ec0fbbf6fb62') in 0.0110779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.939738 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f2df93c7515d0b6cc6db7d2b9d344895') in 0.0103583 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.409144 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ed2df5304bad93185a98723492c5743e') in 0.0114268 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.919313 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '673731021a8e1b2b605f2d662fa45e7e') in 0.0101839 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.027005 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3b01f4161e46afcbce187af1f99208ea') in 0.0115457 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.941252 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '1b017ed7f7b1c68a176be3023b4b62d3') in 0.0129838 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.050183 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ccf5a66869b2551bdf64cfcf91d00e29') in 0.0108891 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.941505 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '397f93d0207ef6256116f644deede55c') in 0.0100863 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.833563 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '36b2e5e71f44af7b6cc9b38f61be5085') in 0.011856 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.935572 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '4cf910d00110dbad671fcd30096df914') in 0.0100281 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.983834 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '603b2626f1415813d213949535e2661b') in 0.011253 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.943908 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9ccbf5621aa7ba030407fbc4067f2169') in 0.0118566 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.746715 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '68fed1b9cbf700016693c0ac5ff5dd8b') in 0.0112393 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.765579 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e81312fcbde441b35717a71a171b436e') in 0.010996 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.938789 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9cb99d6aedcac2901ac1259d9db278b1') in 0.0129113 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.996813 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '216d827140b6fa17e7e7f49983ceb4ca') in 0.0108845 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.941809 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0ce1f75bf066ad8dd597437f07c70b8d') in 0.0103896 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.609689 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5674063142849cd56928695c18d51d9c') in 0.0111406 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.942775 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '8a2f9c0f9d5b782f6f9e951ff5785625') in 0.0099752 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.188377 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '825af81a4ffb2ded06eeab1fe5c448b3') in 0.0124958 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.738231 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '2654b444a942a901c762a942cef4fa6d') in 0.0125353 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.186922 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5da96ef6f2436af84d5a1d689659f9c5') in 0.0108851 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.931965 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '079dad23d6d3eedbd58f2045e137caea') in 0.0113126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 3.205942 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '876843e1ace8ad82e62a0b72d6836634') in 0.0117789 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.939164 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f5b224aa92d662518853e4df132d0c1f') in 0.0101894 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.593276 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4ed07fcd7e2293fe17cbb00cdf34c239') in 0.0126059 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.935983 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f8574ccaa58d5a9d8eaa04ebb588d774') in 0.0105733 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 11.866098 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '734b57efdeeb0d633fba5cecf8d0b335') in 0.0135984 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.925174 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '303a021b7d9f0d2c17557362839b6dbb') in 0.0101587 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 12.867485 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '336c6b75bfa42f8e036ccc024058cc4b') in 0.0111711 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.941071 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '0936e8f140dc00de1531bc776ae22415') in 0.011466 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e7b2e1ac2b6cb0cd877d72fd5350cdda') in 0.0107484 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.170828 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '88522f826758810078c9e699bf6d056b') in 0.0115481 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.936544 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '83f8054405badd2367ec30df1307d999') in 0.009995 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.784388 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '34392b4d3152afb45243d800ea289332') in 0.0108075 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.942001 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f92f90d248ef038b0f8e88ea1a4c41a4') in 0.0121214 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.851785 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '532234e8703a576fe23d510116351f9b') in 0.0109978 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.940775 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '9e1f5e75b95e684629c36921a5cbf7e6') in 0.0105486 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.408939 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ebe93615961a2a1e0e8a55215afc58eb') in 0.0112767 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.926180 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f26293aa6987bab38a752caf87f47807') in 0.0121413 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.788970 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '58c40d66a45900c01ae5da80d70debef') in 0.0118785 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.941237 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'f1226049e21d95dbd9d254d56905e6de') in 0.011962 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 177
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.074049 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '83b79fb531192b6a8be10d98acf1e9f7') in 0.0116819 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.931881 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e84878055f3a8762464c38cc51d39c54') in 0.0100537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.396447 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '3dabd02e8ba074c7304146e2e97a0f71') in 0.0114827 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.942680 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '3dbf1a7851530db9fd9b87a0cb8fee75') in 0.0102345 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.213571 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '864d07ee790308bbe64d0e4459271c53') in 0.0122115 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.935756 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '36bbc75362ebabf1f81bfc3cea963a8b') in 0.0107436 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.988415 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5517cfe4e6731ebdb50d734ed45fda2b') in 0.0114922 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.170478 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '39324e430ffb5b561056bc28254cf78e') in 0.0139982 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.933427 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '5e69f6d45259b70ef441d35b07d4d522') in 0.0132302 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.597250 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2b0890ac250113c354347266d05d9d02') in 0.0159408 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.932133 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'e2812dfdd8a74062f7988e3ad376c4e8') in 0.0101421 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 9.242288 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a85d79d634c2b855a95c588da8f55477') in 0.0120882 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 185
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.941213 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '7f728ccde46c42bcead27f4a6a7f7491') in 0.0110547 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 181
+
+========================================================================
+Received Import Request.
+  Time since last request: 41.709378 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0c87846516c38041cece3debb24fdf13') in 0.0116401 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 186
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.937173 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'ac7ee048ee49d211ff47a6ec2326abea') in 0.0131297 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 182
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.175859 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'bc83f04402215c0541de667e95d84ba4') in 0.0115803 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 186
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.940478 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'cd45736dd8006c0dc7eae27a80ba5eec') in 0.0106629 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 182
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.663082 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5db2d59f25d2303395299ede61e40022') in 0.0108933 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 186
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.938425 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: '94bc3c389772d10143238d1db64503ef') in 0.010253 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 182
+
+========================================================================
+Received Import Request.
+  Time since last request: 10.871879 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '419052f16583259200f3eb5b278e153c') in 0.0119544 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 186
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.928586 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(2089858483,192608db42251d675da83286b1cce702) (ScriptedImporter) -> (artifact id: 'd04873ac4b8030cd1ae1ad9f09561518') in 0.0123297 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 182
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.625 seconds
+Refreshing native plugins compatible for Editor in 0.73 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.624 seconds
+Domain Reload Profiling: 1249ms
+	BeginReloadAssembly (207ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (19ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (63ms)
+	RebuildCommonClasses (34ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (349ms)
+		LoadAssemblies (265ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (157ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (1ms)
+			BuildScriptInfoCaches (136ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (625ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (497ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (333ms)
+			ProcessInitializeOnLoadMethodAttributes (44ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (19ms)
+Refreshing native plugins compatible for Editor in 0.76 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6213 unused Assets / (4.9 MB). Loaded Objects now: 6995.
+Memory consumption went from 154.2 MB to 149.2 MB.
+Total: 7.646000 ms (FindLiveObjects: 0.609200 ms CreateObjectMapping: 0.680200 ms MarkObjects: 4.309200 ms  DeleteObjects: 2.046800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.575 seconds
+Refreshing native plugins compatible for Editor in 0.71 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Error saving file Library/StateCache/LayerSettings/9e/9ecc5c3c162a7aba29bafa64c8b94b7c.json. Error: System.IO.IOException: Sharing violation on path C:\Local Programming Projects\Unity\try3\third_person_shooter3\Library\StateCache\LayerSettings\9e\9ecc5c3c162a7aba29bafa64c8b94b7c.json
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.Boolean anonymous, System.IO.FileOptions options) [0x0019e] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at System.IO.FileStream..ctor (System.String path, System.IO.FileMode mode, System.IO.FileAccess access, System.IO.FileShare share, System.Int32 bufferSize, System.IO.FileOptions options) [0x00000] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.FileStream..ctor(string,System.IO.FileMode,System.IO.FileAccess,System.IO.FileShare,int,System.IO.FileOptions)
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding, System.Int32 bufferSize) [0x00055] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at System.IO.StreamWriter..ctor (System.String path, System.Boolean append, System.Text.Encoding encoding) [0x00000] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at (wrapper remoting-invoke-with-check) System.IO.StreamWriter..ctor(string,bool,System.Text.Encoding)
+  at System.IO.File.WriteAllText (System.String path, System.String contents, System.Text.Encoding encoding) [0x00034] in <715c8f689fc74561a4fef078d73c94aa>:0 
+  at UnityEditor.StateCache`1[T].SetState (UnityEngine.Hash128 key, T obj) [0x0004b] in <f255d7ad41bf4adf8576cc6ca3827ea0>:0 
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogError (object)
+UnityEditor.StateCache`1<UnityEditor.Tools/LayerSettings>:SetState (UnityEngine.Hash128,UnityEditor.Tools/LayerSettings)
+UnityEditor.Tools:set_lockedLayers (int)
+UnityEditor.Tools:OnEnable ()
+
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.674 seconds
+Domain Reload Profiling: 1249ms
+	BeginReloadAssembly (176ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (46ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (335ms)
+		LoadAssemblies (271ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (139ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (121ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (675ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (538ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (102ms)
+			ProcessInitializeOnLoadAttributes (375ms)
+			ProcessInitializeOnLoadMethodAttributes (50ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (26ms)
+Refreshing native plugins compatible for Editor in 0.78 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6210 unused Assets / (4.3 MB). Loaded Objects now: 6998.
+Memory consumption went from 154.0 MB to 149.7 MB.
+Total: 9.521100 ms (FindLiveObjects: 0.680700 ms CreateObjectMapping: 0.689400 ms MarkObjects: 5.804700 ms  DeleteObjects: 2.344900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.563 seconds
+Refreshing native plugins compatible for Editor in 0.73 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.718 seconds
+Domain Reload Profiling: 1281ms
+	BeginReloadAssembly (161ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (40ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (338ms)
+		LoadAssemblies (262ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (147ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (129ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (719ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (581ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (112ms)
+			ProcessInitializeOnLoadAttributes (404ms)
+			ProcessInitializeOnLoadMethodAttributes (54ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (21ms)
+Refreshing native plugins compatible for Editor in 1.20 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6210 unused Assets / (4.9 MB). Loaded Objects now: 7001.
+Memory consumption went from 154.1 MB to 149.2 MB.
+Total: 8.508300 ms (FindLiveObjects: 0.670800 ms CreateObjectMapping: 0.815500 ms MarkObjects: 4.685600 ms  DeleteObjects: 2.335700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.563 seconds
+Refreshing native plugins compatible for Editor in 0.81 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.651 seconds
+Domain Reload Profiling: 1213ms
+	BeginReloadAssembly (168ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (42ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (25ms)
+	LoadAllAssembliesAndSetupDomain (330ms)
+		LoadAssemblies (263ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (140ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (122ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (652ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (519ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (101ms)
+			ProcessInitializeOnLoadAttributes (356ms)
+			ProcessInitializeOnLoadMethodAttributes (50ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Refreshing native plugins compatible for Editor in 0.81 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6210 unused Assets / (4.7 MB). Loaded Objects now: 7004.
+Memory consumption went from 154.1 MB to 149.5 MB.
+Total: 8.395800 ms (FindLiveObjects: 0.682100 ms CreateObjectMapping: 0.740900 ms MarkObjects: 4.735300 ms  DeleteObjects: 2.237000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 52902.462198 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c1ccb357815a4ba731d533abf5198107') in 0.3638886 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 186
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.770686 seconds.
+  path: Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab
+  artifactKey: Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/_ProjectFiles/Scripts/Enemies/SimpleZombies_01_Blue Variant.prefab using Guid(89015dedfdac8c54e92202e2f2d58f46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cb481a006fd6108b90c97597787bc121') in 0.0111557 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 186
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-UN9T-W6V2-UX56-VZ7A-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 6872684517808-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+- Loaded All Assemblies, in  0.572 seconds
+Refreshing native plugins compatible for Editor in 0.70 ms, found 3 plugins.
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.661 seconds
+Domain Reload Profiling: 1232ms
+	BeginReloadAssembly (184ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (18ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (48ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (325ms)
+		LoadAssemblies (258ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (138ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (121ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (661ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (526ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (2ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (104ms)
+			ProcessInitializeOnLoadAttributes (362ms)
+			ProcessInitializeOnLoadMethodAttributes (49ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (23ms)
+Refreshing native plugins compatible for Editor in 0.97 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 13 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6210 unused Assets / (4.6 MB). Loaded Objects now: 7027.
+Memory consumption went from 154.3 MB to 149.7 MB.
+Total: 10.258300 ms (FindLiveObjects: 0.664700 ms CreateObjectMapping: 0.772200 ms MarkObjects: 5.882600 ms  DeleteObjects: 2.937800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
